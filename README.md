@@ -20,3 +20,5 @@ O objetivo deste desafio é criar uma classe genérica que represente um herói 
 ```text
 o mago atacou usando magia
 o guerreiro atacou usando espada
+
+🔮 ⚔️ 🧘 🥷
